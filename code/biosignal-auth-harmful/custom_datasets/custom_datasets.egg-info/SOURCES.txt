@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+custom_datasets/__init__.py
+custom_datasets/datasets.py
+custom_datasets/processing.py
+custom_datasets/properties.py
+custom_datasets.egg-info/PKG-INFO
+custom_datasets.egg-info/SOURCES.txt
+custom_datasets.egg-info/dependency_links.txt
+custom_datasets.egg-info/requires.txt
+custom_datasets.egg-info/top_level.txt

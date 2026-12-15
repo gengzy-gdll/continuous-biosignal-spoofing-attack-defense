@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 数据与训练产物（不入库）
+datasets/
+ckpts/
+saved_models/
+*.pt
+*.pth
+*.npy
+*.mat
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+tqdm
+numpy
+mat73
+pyedflib
+wfdb
